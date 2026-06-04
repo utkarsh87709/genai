@@ -1,0 +1,562 @@
+Design a comprehensive high-fidelity enterprise product prototype for a defence-grade, air-gapped GenAI platform called:
+
+“GenAI-Based Automated Document Generation System”
+
+The product is a secure, on-premise, offline, mission-critical document intelligence system for defence, government, and high-security engineering environments. It should feel like a next-generation version of NotebookLM combined with a secure defence analytics platform. The experience must be modern, premium, authoritative, highly capable, and built for classified or restricted environments. It must not look like a generic SaaS chatbot. It should feel like a defence-ready AI workspace with trust, traceability, structure, and power.
+
+The design objective is to create the foundational prototype for the product, including:
+1. Secure login screen
+2. Air-gapped landing dashboard
+3. Main AI workspace for document-grounded interaction
+4. Knowledge ingestion panel
+5. Source-aware answer and document generation panel
+6. Draft document workspace
+7. Right-side traceability / citations / compliance inspector
+8. Navigation patterns and reusable design system behavior
+
+The output should be a polished, enterprise-grade UI system with multiple connected desktop screens. Use a modern dark theme with restrained military/defence-inspired aesthetics. The look and feel should communicate:
+- secure
+- advanced
+- calm
+- precise
+- auditable
+- modern
+- mission-ready
+
+Avoid overly futuristic sci-fi visuals. Avoid flashy consumer AI aesthetics. This must feel real, premium, deployable, and appropriate for procurement, engineering, certification, and IT security teams.
+
+-----------------------------------
+OVERALL PRODUCT CONCEPT
+-----------------------------------
+
+This product works inside a fully air-gapped environment. No internet, no external APIs, no cloud dependency. It ingests internal PDFs, scanned manuals, SOPs, videos, procurement documents, policy circulars, technical specifications, and archived records. It builds an internal grounded knowledge base and helps users:
+- ask questions
+- summarize technical materials
+- compare policies and documents
+- generate formal outputs like RFPs, SRDs, SDDs, ICDs, SOPs, sanction notes, safety case analyses, and compliance documents
+- trace every output back to internal source material
+- preserve classification controls and auditability
+
+The prototype should be designed for a 16:9 desktop application used in a secure operations center, defence engineering office, or restricted government department.
+
+-----------------------------------
+VISUAL STYLE
+-----------------------------------
+
+Create a premium dark enterprise UI with subtle visual hierarchy and exceptional clarity.
+
+Primary style direction:
+- Defence-grade enterprise interface
+- Inspired by modern intelligence platforms, data-rich command interfaces, and premium enterprise AI tools
+- Clean, refined, highly structured
+- Strong use of panels, layered surfaces, subtle borders, and controlled spacing
+- Dense enough to feel powerful, but not cluttered
+- Strong typography and grid discipline
+
+Color palette:
+- Deep charcoal / graphite background
+- Layered neutral dark panels
+- Cool steel blue accents
+- Teal or cyan for active AI interactions
+- Amber or muted orange for warnings / validation issues
+- Soft green for “verified / compliant / grounded”
+- Red only for critical security violations or denied actions
+- Avoid neon overload
+
+Typography:
+- Crisp, modern sans-serif
+- Strong hierarchy
+- Large confident page titles
+- Medium-weight section headers
+- Compact labels for metadata and evidence panels
+
+Design characteristics:
+- Rounded corners, but restrained and professional
+- Subtle shadows and panel separation
+- Strong use of iconography
+- Compact but readable enterprise spacing
+- Rich tables, cards, chips, tags, and status indicators
+- Highly polished interaction states
+
+-----------------------------------
+DESIGN SYSTEM / FOUNDATIONAL COMPONENTS
+-----------------------------------
+
+Use and repeat a consistent component language:
+- Top header bar
+- Left global navigation rail
+- Contextual sub-navigation
+- Panel-based work areas
+- Search bars
+- Prompt input area
+- Source cards
+- Evidence chips
+- Classification badges
+- Workflow step indicators
+- Status tags like:
+  - Air-Gapped
+  - Internal Sources Only
+  - Grounded
+  - Draft
+  - Awaiting Review
+  - Compliant
+  - Restricted
+  - Confidential
+- Buttons:
+  - Primary
+  - Secondary
+  - Ghost
+  - Destructive
+- Upload area / drag-and-drop zones
+- Tabs
+- Accordions
+- Expandable side inspectors
+- Timeline / audit activity snippets
+- Generated document section blocks
+- Citation links and source anchors
+- Confidence meter
+- Warning / traceability indicators
+
+-----------------------------------
+SCREEN 1 — SECURE LOGIN / ACCESS GATE
+-----------------------------------
+
+Design a premium secure login screen for an air-gapped defence AI platform.
+
+Layout:
+- Split layout or centered card with supporting visual panel
+- Left side can include a subtle product statement and secure environment messaging
+- Right side contains secure login form
+
+Content:
+- Product name:
+  “GenAI-Based Automated Document Generation System”
+- Subtitle:
+  “Secure Intelligence for Air-Gapped Document Operations”
+- Login fields:
+  - Official Email / User ID
+  - Password
+  - Secure Token / Smart Card Authentication
+- Buttons:
+  - Sign In
+  - Use CAC / Hardware Token
+- Security indicators:
+  - Air-Gapped Environment
+  - On-Premise Deployment
+  - Internal Access Only
+  - Audit Enabled
+- Small panel showing last sync / model pack version / knowledge pack version / policy baseline version
+- A discreet compliance footer:
+  “No external connectivity. All prompts, documents, and outputs remain inside the secure environment.”
+
+Add subtle background visual motifs:
+- layered blueprint lines
+- structured grid
+- secure network schematic
+- shield/lock visual cues
+But keep it elegant and understated.
+
+-----------------------------------
+SCREEN 2 — LANDING DASHBOARD / HOME
+-----------------------------------
+
+Design the post-login landing dashboard.
+
+This should feel like the operational home for the platform. It should immediately communicate trust, readiness, activity, and capability.
+
+Layout:
+- Left vertical navigation rail
+- Top horizontal header
+- Main dashboard area composed of cards and panels
+- Right small activity / compliance rail optional
+
+Top header:
+- Workspace selector
+- Search all documents / sessions / drafts
+- Notification center
+- Classification mode indicator
+- User profile
+- Current environment badge: “AIR-GAPPED / ON-PREMISE”
+
+Left navigation:
+- Home
+- Workspaces
+- Knowledge Base
+- Ingestion
+- Ask AI
+- Compare
+- Generate
+- Drafts
+- Compliance Review
+- Audit Trail
+- Admin / Policy Controls
+
+Dashboard cards:
+1. Welcome / quick action hero panel
+   - “What would you like to do today?”
+   - Quick actions:
+     - Ask from internal corpus
+     - Generate new RFP
+     - Generate SRD
+     - Compare policy documents
+     - Upload new source material
+     - Open recent notebook
+
+2. Knowledge base status
+   - total ingested documents
+   - scanned files processed
+   - video transcripts available
+   - indexed knowledge packs
+   - last ingestion timestamp
+
+3. Security / trust panel
+   - Internal Sources Only: Active
+   - External Access: Blocked
+   - Citation Enforcement: Enabled
+   - Audit Logging: Active
+   - Policy Guardrails: Enforced
+
+4. Recent workspaces / notebooks
+   - Procurement modernization
+   - Naval communication subsystem SRD
+   - Safety case compliance review
+   - Legacy RFP normalization
+   - Radar integration technical digest
+
+5. Recent generated outputs
+   - RFP draft v0.9
+   - SRD initial structure
+   - Compliance delta summary
+   - Training note synthesis
+
+6. Organization-level usage panel
+   - Teams using system:
+     Engineering, Procurement, Certification, IT Security
+   - Optional tiny charts or activity strips
+
+7. Alerts / pending actions
+   - Missing source mapping in one draft
+   - 2 outputs awaiting compliance review
+   - 1 knowledge pack ingestion pending validation
+
+The dashboard should feel operational, living, and enterprise-grade.
+
+-----------------------------------
+SCREEN 3 — MAIN AI WORKSPACE (NOTEBOOK-STYLE, BUT DEFENCE-GRADE)
+-----------------------------------
+
+This is the core screen and should be the star of the prototype.
+
+Create a powerful multi-panel workspace inspired by NotebookLM, but significantly more enterprise, structured, and secure.
+
+The workspace should include:
+
+A. LEFT SIDEBAR — WORKSPACE / SOURCE LIBRARY
+- Workspace title:
+  “Naval Communications RFP Preparation”
+- Classification badge
+- Workspace description
+- Source groups:
+  - Technical Manuals
+  - Legacy RFPs
+  - Policy Circulars
+  - Compliance Checklists
+  - Training Videos
+  - Archived Office Notes
+- Each source item should show:
+  - file name
+  - type icon
+  - classification label
+  - ingestion status
+  - citation availability
+  - number of references used
+- Buttons:
+  - Add Sources
+  - Create Source Collection
+  - Filter by Type
+  - Filter by Classification
+
+B. CENTER PANEL — AI CHAT / TASK INTERACTION
+This must feel like the main intelligence interface.
+
+At top:
+- Workspace breadcrumbs
+- Active mode tabs:
+  - Ask
+  - Summarize
+  - Compare
+  - Generate
+  - Extract
+- Prompt suggestions
+- Session context label:
+  “Grounded to selected internal documents only”
+
+Conversation area:
+- User asks:
+  “Generate an initial RFP draft for the naval communications upgrade using the selected legacy RFPs, technical manuals, and policy circulars.”
+- AI response appears in a rich structured format, not just plain text
+- Response includes:
+  - concise executive summary
+  - recommended sections
+  - highlighted assumptions
+  - compliance-sensitive areas
+  - generation status
+- Visible inline citations attached to paragraphs
+- Expandable evidence anchors
+- Confidence and grounding badges
+- Buttons:
+  - Insert into Draft
+  - Expand with more sources
+  - Compare with prior policy
+  - Flag for Review
+
+At bottom:
+- Large premium prompt composer
+- Multi-line prompt area
+- Upload icon
+- Attach source collection
+- Choose output type dropdown
+- Choose document template dropdown
+- Toggle:
+  - Strict citation mode
+  - Compliance-aware generation
+  - Only approved sources
+- Send button
+
+C. RIGHT PANEL — EVIDENCE / TRACEABILITY / COMPLIANCE INSPECTOR
+This panel is critical.
+
+It should show:
+1. Sources used in current response
+   - snippet preview
+   - document title
+   - page number
+   - confidence
+   - classification
+   - “Open in source viewer”
+
+2. Traceability graph or evidence chain
+   - Prompt
+   - Retrieved sources
+   - Policy checks
+   - Generated output
+
+3. Compliance checks
+   - terminology normalized
+   - mandatory clauses detected
+   - outdated policy references flagged
+   - missing approval references
+   - unverified claim indicators
+
+4. Audit info
+   - generated by
+   - timestamp
+   - model used
+   - policy pack version
+   - knowledge baseline version
+
+This panel should feel precise, credible, and indispensable.
+
+-----------------------------------
+SCREEN 4 — KNOWLEDGE INGESTION / SOURCE ONBOARDING
+-----------------------------------
+
+Design a dedicated ingestion interface that supports multi-modal secure content onboarding.
+
+Layout:
+- Main ingestion canvas
+- Left mini-step navigator
+- Right source preview / metadata panel
+
+Flow sections:
+1. Upload Zone
+   - Drag and drop files
+   - Add from secure repository
+   - Add scanned images
+   - Add offline web snapshots
+   - Add audio/video for transcription
+
+2. Processing Pipeline View
+   - OCR
+   - Speech-to-text
+   - language detection
+   - chunking
+   - metadata extraction
+   - embedding
+   - indexing
+   Show them as visual workflow steps with live statuses.
+
+3. Metadata tagging
+   - document title
+   - source unit / department
+   - author
+   - date
+   - project
+   - document type
+   - classification
+   - retention category
+   - approval status
+
+4. Source validation
+   - scan quality score
+   - transcript completeness
+   - duplicate detection
+   - version match
+   - policy relevance
+
+5. Final action buttons
+   - Save to knowledge base
+   - Save as restricted source
+   - Assign to workspace
+   - Queue for review
+
+This screen must feel like a controlled intelligence ingestion workflow, not a generic upload screen.
+
+-----------------------------------
+SCREEN 5 — DOCUMENT DRAFTING WORKSPACE
+-----------------------------------
+
+Design a formal draft editor for generated outputs.
+
+This is where generated responses become official documents.
+
+Layout:
+- Left outline / section navigator
+- Center document editor
+- Right review / sources / comments inspector
+
+Document example:
+“System Requirements Document — Naval Communications Upgrade”
+
+Editor behavior:
+- Generated sections with structured headings
+- Formal document formatting
+- Section completion markers
+- Suggested missing sections
+- Inline citations
+- Clause origin markers
+- Buttons for:
+  - Regenerate section
+  - Rewrite in formal tone
+  - Add compliance references
+  - Expand from source
+  - Compare against previous version
+
+Right panel should include:
+- Source references for selected paragraph
+- Compliance notes
+- terminology normalization suggestions
+- comments / approvals
+- section completeness score
+
+Top toolbar:
+- Export DOCX
+- Export PDF
+- Save Draft
+- Submit for Review
+- View Audit Trail
+- View Comparison
+- Lock Draft
+
+This screen should feel like a fusion of a modern collaborative editor and a regulated documentation system.
+
+-----------------------------------
+SCREEN 6 — SOURCE VIEWER / EVIDENCE MODAL
+-----------------------------------
+
+Design a modal or side-by-side source viewer.
+
+Purpose:
+When the user clicks a citation, they should see the exact underlying internal source.
+
+Features:
+- PDF viewer / transcript viewer / image text viewer
+- highlighted referenced text
+- page / section navigation
+- metadata panel
+- classification warning strip
+- “Used in outputs” references
+- compare source with generated section
+- add selected passage to notebook / prompt context
+
+This is essential for trust and should look beautiful and professional.
+
+-----------------------------------
+KEY UX BEHAVIORS TO VISUALIZE
+-----------------------------------
+
+Across the prototype, make sure the UI visibly supports these product expectations:
+- internal corpus only
+- no hallucination posture
+- source-grounded answers
+- classification-aware access
+- auditable generation
+- formal document workflows
+- multi-modal ingestion
+- reusable workspaces
+- notebook-like source grouping
+- side-by-side source + generated output review
+- confidence and evidence visibility
+- compliance review readiness
+- role-based usability for engineering, procurement, certification, and IT security teams
+
+-----------------------------------
+MICROINTERACTIONS / STATUS STATES
+-----------------------------------
+
+Show realistic states:
+- uploading
+- processing
+- indexed
+- grounded
+- restricted
+- warning
+- partially cited
+- review pending
+- compliant
+- export ready
+
+Make the interface look alive with:
+- status pulses
+- progress steps
+- hoverable evidence chips
+- expandable cards
+- pinned source collections
+- floating quick actions
+
+-----------------------------------
+CONTENT EXAMPLES TO INCLUDE
+-----------------------------------
+
+Use realistic example labels and content such as:
+- “Legacy Naval Communications RFP 2021”
+- “Defence Procurement Circular 17-B”
+- “Training Video: Secure Radio Configuration”
+- “System Design Manual — Tactical Relay Unit”
+- “Certification Checklist — Signal Integrity”
+- “Generate a procurement-compliant draft using existing sanction note language and current policy references.”
+- “Compare this draft against archived policy circulars and flag terminology deviations.”
+
+-----------------------------------
+PROTOTYPE QUALITY EXPECTATION
+-----------------------------------
+
+This should be a very polished design exploration, not wireframes.
+It must feel like a real premium enterprise product prototype suitable for:
+- executive demo
+- proposal visualization
+- concept validation
+- product roadmap presentation
+
+The prototype should look as if it could be presented in a 2.5-minute product demo video for a defence stakeholder audience.
+
+Prioritize:
+- beauty
+- structure
+- clarity
+- trust
+- capability
+- authority
+- auditability
+
+Generate all screens in one cohesive design system with strong consistency.
